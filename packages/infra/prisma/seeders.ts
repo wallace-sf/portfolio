@@ -64,6 +64,7 @@ export const ID = {
   blogPosts: {
     studioMirDigitalExperience: '60000000-0000-4000-8000-000000000009',
     firstFreelanceLessons: '60000000-0000-4000-8000-000000000010',
+    shadowDomReactWidget: '60000000-0000-4000-8000-000000000011',
   },
 };
 
@@ -1175,7 +1176,7 @@ State was managed via React Context API, flowing through the entire storefront c
 
 ### Solving CSS isolation with Shadow DOM
 
-While testing across different Shopify themes, I found that merchant CSS would leak into the widget and break the layout in unpredictable ways. ==I investigated the root cause, identified Shadow DOM as the right boundary, and implemented it to fully isolate the app's styles== from whatever the host storefront was doing. Nobody asked for that fix. I made the call myself after diagnosing the problem.
+While testing across different Shopify themes, I found that merchant CSS would leak into the widget and break the layout in unpredictable ways. ==I investigated the root cause, identified Shadow DOM as the right boundary, and implemented it to isolate the app's styles== from the host theme's rules. Nobody asked for that fix. I made the call myself after diagnosing the problem.
 
 ### Performance improvements
 
@@ -1249,7 +1250,7 @@ O estado era gerenciado via React Context API, fluindo por toda a árvore de com
 
 ### Resolvendo o isolamento de CSS com Shadow DOM
 
-Ao testar em diferentes temas da Shopify, descobri que o CSS dos merchants vazava para dentro do widget e quebrava o layout de formas imprevisíveis. ==Investiguei a causa raiz, identifiquei o Shadow DOM como o limite correto e o implementei para isolar completamente os estilos do app== de qualquer coisa que o storefront host estivesse fazendo. Ninguém pediu esse ajuste. Tomei a decisão sozinho depois de diagnosticar o problema.
+Ao testar em diferentes temas da Shopify, descobri que o CSS dos merchants vazava para dentro do widget e quebrava o layout de formas imprevisíveis. ==Investiguei a causa raiz, identifiquei o Shadow DOM como o limite correto e o implementei para isolar os estilos do app== das regras do tema da loja. Ninguém pediu esse ajuste. Tomei a decisão sozinho depois de diagnosticar o problema.
 
 ### Melhorias de performance
 
@@ -1323,7 +1324,7 @@ El estado se gestionó mediante React Context API, fluyendo por todo el árbol d
 
 ### Resolviendo el aislamiento de CSS con Shadow DOM
 
-Al probar en distintos temas de Shopify, descubrí que el CSS de los merchants se filtraba al widget y rompía el diseño de formas impredecibles. ==Investigué la causa raíz, identifiqué Shadow DOM como el límite correcto y lo implementé para aislar completamente los estilos de la app== de lo que hiciera el storefront anfitrión. Nadie pidió ese ajuste. Tomé la decisión yo mismo tras diagnosticar el problema.
+Al probar en distintos temas de Shopify, descubrí que el CSS de los merchants se filtraba al widget y rompía el diseño de formas impredecibles. ==Investigué la causa raíz, identifiqué Shadow DOM como el límite correcto y lo implementé para aislar los estilos de la app== de las reglas del tema de la tienda. Nadie pidió ese ajuste. Tomé la decisión yo mismo tras diagnosticar el problema.
 
 ### Mejoras de rendimiento
 
