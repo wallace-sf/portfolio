@@ -39,6 +39,7 @@ export const ID = {
     vite: '20000000-0000-4000-8000-000000000020',
     prisma: '20000000-0000-4000-8000-000000000021',
     supabase: '20000000-0000-4000-8000-000000000022',
+    sass: '20000000-0000-4000-8000-000000000023',
   },
   projects: {
     portfolio: '30000000-0000-4000-8000-000000000001',
@@ -201,6 +202,12 @@ export async function seedSkills(db: PrismaClient): Promise<void> {
       icon: 'simple-icons:supabase',
       type: 'TECHNOLOGY' as const,
       description: loc('Supabase', 'Supabase'),
+    },
+    {
+      id: ID.skills.sass,
+      icon: 'logos:sass',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Sass', 'Sass'),
     },
     {
       id: ID.skills.communication,
@@ -1379,6 +1386,7 @@ El storefront y el admin de merchants viven en un único monorepo con npm worksp
       skillIds: [
         ID.skills.typescript,
         ID.skills.react,
+        ID.skills.sass,
         ID.skills.shopify,
         ID.skills.framerMotion,
         ID.skills.vite,
