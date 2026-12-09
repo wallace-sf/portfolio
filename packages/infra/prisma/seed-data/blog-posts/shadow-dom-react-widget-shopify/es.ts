@@ -107,7 +107,7 @@ Para un widget que necesitaba hablar con la página todo el tiempo, ese costo no
 
 ## Cómo lo validé
 
-Probé el widget en temas de referencia recomendados por Shopify y en temas de tiendas más complejos, con más reglas globales. Los conflictos de CSS que encontré en esas pruebas se resolvieron con la solución descrita aquí.
+Probé el widget en temas de referencia recomendados por Shopify y en temas de tiendas más complejos, con más reglas globales. Los conflictos de CSS que encontré en esas pruebas se resolvieron con la solución descrita aquí: después de Shadow DOM, los temas ya no afectaron el widget.
 
 Si armara esa lista de verificación hoy, revisaría en cada tema:
 
@@ -119,7 +119,7 @@ Si armara esa lista de verificación hoy, revisaría en cada tema:
 
 ## Lo que Shadow DOM no aísla
 
-Shadow DOM bloquea selectores, pero no convierte el widget en una isla. Los puntos siguientes son consideraciones generales, válidas para cualquier widget en esta situación:
+Shadow DOM bloquea selectores, pero no convierte el widget en una isla. Ninguno de los puntos siguientes causó problemas en BUYR, pero valen para cualquier widget en esta situación y explican por qué un tema distinto todavía puede sorprender:
 
 - **Propiedades heredadas** como \`font-family\`, \`color\` y \`line-height\` pasan del host al interior de la shadow root. Un \`all: initial\` en el contenedor del widget corta esa herencia. Tiene que ir en el contenedor, y no en una regla \`:host\`: el host forma parte de la página, y las reglas del tema que lo alcanzan le ganan a \`:host\`.
 - **Variables CSS** también se heredan, y \`all\` no las reinicia. Puede ser útil para exponer tokens a propósito, pero el tema puede definir una variable con el mismo nombre.

@@ -107,7 +107,7 @@ For a widget that needed to talk to the page all the time, that cost didn't pay 
 
 ## How I validated it
 
-I tested the widget on reference themes recommended by Shopify and on more complex store themes with more global rules. The CSS conflicts I found in those tests were resolved with the solution described here.
+I tested the widget on reference themes recommended by Shopify and on more complex store themes with more global rules. The CSS conflicts I found in those tests were resolved with the solution described here: after Shadow DOM, the themes no longer affected the widget.
 
 If I were putting that checklist together today, I'd check on each theme:
 
@@ -119,7 +119,7 @@ If I were putting that checklist together today, I'd check on each theme:
 
 ## What Shadow DOM doesn't isolate
 
-Shadow DOM blocks selectors, but it doesn't turn the widget into an island. The points below are general considerations that apply to any widget in this situation:
+Shadow DOM blocks selectors, but it doesn't turn the widget into an island. None of the points below caused problems at BUYR, but they apply to any widget in this situation and explain why a different theme can still surprise you:
 
 - **Inherited properties** such as \`font-family\`, \`color\` and \`line-height\` pass from the host into the shadow root. An \`all: initial\` on the widget's container cuts that inheritance off. It has to be on the container, not in a \`:host\` rule: the host is part of the page, and theme rules that match it win over \`:host\`.
 - **CSS variables** are inherited too, and \`all\` doesn't reset them. That can be useful for exposing tokens on purpose, but the theme may define a variable with the same name.
