@@ -1204,7 +1204,7 @@ On the merchant side, I built the offer acceptance flow first: a pixel-perfect i
 
 ## Technical Highlights
 
-The storefront and merchant admin live in one monorepo built with npm workspaces, kept as fully separate apps (Vite + Tailwind on one side, Shopify Polaris on the other). ==Framer Motion== drives a multi-state, choreographed animation system through React Context API, while Shadow DOM keeps CSS isolated across unpredictable storefront host environments.
+The storefront and merchant admin live in one monorepo built with npm workspaces, kept as fully separate apps (Vite + Sass on one side, Shopify Polaris on the other). ==Framer Motion== drives a multi-state, choreographed animation system through React Context API, while Shadow DOM keeps CSS isolated across unpredictable storefront host environments.
 
 - **Shopify App Bridge**, **Theme App Extensions**, and **Storefront API**, learned and applied in full across both contexts
 - **Fixed deadline** delivery with a structured post-MVP improvement phase
@@ -1214,7 +1214,7 @@ The storefront and merchant admin live in one monorepo built with npm workspaces
 - [React](https://react.dev): storefront widget and merchant admin UI; state managed via Context API across both apps
 - [Framer Motion](https://www.framer.com/motion/): multi-state animation system for the offer lifecycle (idle, in progress, success, existing offer)
 - [Shopify Polaris](https://polaris.shopify.com): component library for the three merchant admin screens
-- [Tailwind CSS](https://tailwindcss.com): storefront widget styling, scoped inside Shadow DOM
+- [Sass](https://sass-lang.com): storefront widget styling, compiled per component and injected inside the Shadow DOM
 - [Vite](https://vitejs.dev): storefront bundler; critical for the performance optimizations that met App Store requirements
 - [Shopify App Bridge](https://shopify.dev/docs/api/app-bridge): session management and Shopify admin integration
 - [Theme App Extensions](https://shopify.dev/docs/apps/build/online-store/theme-app-extensions): delivery mechanism for the storefront widget into merchant themes
@@ -1278,7 +1278,7 @@ No lado dos merchants, construí primeiro o fluxo de aceitação de ofertas: uma
 
 ## Destaques Técnicos
 
-O storefront e o admin dos merchants vivem em um único monorepo com npm workspaces, mantidos como apps completamente separados (Vite + Tailwind de um lado, Shopify Polaris do outro). O ==Framer Motion== conduz um sistema de animação com múltiplos estados e coreografia via React Context API, enquanto o Shadow DOM mantém o CSS isolado em ambientes de storefront imprevisíveis.
+O storefront e o admin dos merchants vivem em um único monorepo com npm workspaces, mantidos como apps completamente separados (Vite + Sass de um lado, Shopify Polaris do outro). O ==Framer Motion== conduz um sistema de animação com múltiplos estados e coreografia via React Context API, enquanto o Shadow DOM mantém o CSS isolado em ambientes de storefront imprevisíveis.
 
 - **Shopify App Bridge**, **Theme App Extensions** e **Storefront API**, aprendidos e aplicados integralmente em ambos os contextos
 - **Entrega dentro do prazo fixo** com uma fase estruturada de melhorias pós-MVP
@@ -1288,7 +1288,7 @@ O storefront e o admin dos merchants vivem em um único monorepo com npm workspa
 - [React](https://react.dev): widget do storefront e UI do admin dos merchants; estado gerenciado via Context API em ambos os apps
 - [Framer Motion](https://www.framer.com/motion/): sistema de animação com múltiplos estados para o ciclo de vida das ofertas (idle, em andamento, sucesso, oferta existente)
 - [Shopify Polaris](https://polaris.shopify.com): biblioteca de componentes para as três telas do admin dos merchants
-- [Tailwind CSS](https://tailwindcss.com): estilização do widget do storefront, escopada dentro do Shadow DOM
+- [Sass](https://sass-lang.com): estilização do widget do storefront, compilada por componente e injetada dentro do Shadow DOM
 - [Vite](https://vitejs.dev): bundler do storefront; decisivo para as otimizações de performance que atenderam os requisitos da App Store
 - [Shopify App Bridge](https://shopify.dev/docs/api/app-bridge): gerenciamento de sessão e integração com o admin da Shopify
 - [Theme App Extensions](https://shopify.dev/docs/apps/build/online-store/theme-app-extensions): mecanismo de entrega do widget do storefront nos temas dos merchants
@@ -1352,7 +1352,7 @@ En el lado de los merchants, construí primero el flujo de aceptación de oferta
 
 ## Aspectos Técnicos Destacados
 
-El storefront y el admin de merchants viven en un único monorepo con npm workspaces, mantenidos como apps completamente separadas (Vite + Tailwind de un lado, Shopify Polaris del otro). ==Framer Motion== impulsa un sistema de animación con múltiples estados y coreografía vía React Context API, mientras Shadow DOM mantiene el CSS aislado en entornos de storefront impredecibles.
+El storefront y el admin de merchants viven en un único monorepo con npm workspaces, mantenidos como apps completamente separadas (Vite + Sass de un lado, Shopify Polaris del otro). ==Framer Motion== impulsa un sistema de animación con múltiples estados y coreografía vía React Context API, mientras Shadow DOM mantiene el CSS aislado en entornos de storefront impredecibles.
 
 - **Shopify App Bridge**, **Theme App Extensions** y **Storefront API**, aprendidos y aplicados íntegramente en ambos contextos
 - **Entrega en plazo fijo** con una fase estructurada de mejoras post-MVP
@@ -1362,7 +1362,7 @@ El storefront y el admin de merchants viven en un único monorepo con npm worksp
 - [React](https://react.dev): widget del storefront y UI del admin de merchants; estado gestionado via Context API en ambas apps
 - [Framer Motion](https://www.framer.com/motion/): sistema de animación con múltiples estados para el ciclo de vida de las ofertas (idle, en progreso, éxito, oferta existente)
 - [Shopify Polaris](https://polaris.shopify.com): biblioteca de componentes para las tres pantallas del admin de merchants
-- [Tailwind CSS](https://tailwindcss.com): estilos del widget del storefront, encapsulados dentro del Shadow DOM
+- [Sass](https://sass-lang.com): estilos del widget del storefront, compilados por componente e inyectados dentro del Shadow DOM
 - [Vite](https://vitejs.dev): bundler del storefront; clave para las optimizaciones de performance que cumplieron los requisitos de la App Store
 - [Shopify App Bridge](https://shopify.dev/docs/api/app-bridge): gestión de sesión e integración con el admin de Shopify
 - [Theme App Extensions](https://shopify.dev/docs/apps/build/online-store/theme-app-extensions): mecanismo de entrega del widget del storefront en los temas de los merchants
@@ -1379,7 +1379,6 @@ El storefront y el admin de merchants viven en un único monorepo con npm worksp
       skillIds: [
         ID.skills.typescript,
         ID.skills.react,
-        ID.skills.tailwindcss,
         ID.skills.shopify,
         ID.skills.framerMotion,
         ID.skills.vite,
