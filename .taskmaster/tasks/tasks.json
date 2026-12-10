@@ -10238,13 +10238,25 @@
         "priority": "low",
         "subtasks": [],
         "updatedAt": "2026-10-24T02:47:10.899Z"
+      },
+      {
+        "id": "3",
+        "title": "Sync experiences and skills with LinkedIn (#1326)",
+        "description": "Rewrite the five experience descriptions to match LinkedIn, mirror LinkedIn's per-position skills, add 12 new catalog skills, and refresh the resume PDFs.",
+        "details": "GitHub issue #1326. Update packages/infra/prisma/seeders.ts (descriptions in en-US/pt-BR/es, skillIds, new ID.skills entries, Stefanini Brasil). Resume .docx/PDF updated separately and uploaded to Supabase Storage after approval. Test: tsc, seed dev DB, verify About page in all locales.",
+        "testStrategy": "",
+        "status": "done",
+        "dependencies": [],
+        "priority": "medium",
+        "subtasks": [],
+        "updatedAt": "2026-12-10T23:17:03.526Z"
       }
     ],
     "metadata": {
       "version": "1.0.0",
       "lastModified": "2026-10-24T02:47:10.899Z",
-      "taskCount": 2,
-      "completedCount": 2,
+      "taskCount": 3,
+      "completedCount": 3,
       "tags": [
         "career-update"
       ]
