@@ -10392,5 +10392,30 @@
         "blog-post-first-freelance"
       ]
     }
+  },
+  "blog-post-shadow-dom": {
+    "tasks": [
+      {
+        "id": "1",
+        "title": "Post on isolating a React widget from Shopify theme CSS with Shadow DOM (#1322)",
+        "description": "Seed a pt-BR/en-US/es case study on Shadow DOM style isolation for an embedded Shopify widget, with cover, thumbnail and a softened Buyr project claim.",
+        "details": "GitHub issue #1322. Create packages/infra/prisma/seed-data/blog-posts/shadow-dom-react-widget-shopify/, register it in blog-posts/index.ts and ID.blogPosts, soften 'fully isolate' in the Buyr project text. Original illustrative code only. Test: pnpm types, pnpm lint, pnpm --filter @repo/infra test; seed and check the post in all three locales.",
+        "testStrategy": "",
+        "status": "done",
+        "dependencies": [],
+        "priority": "medium",
+        "subtasks": [],
+        "updatedAt": "2026-12-10T17:18:55.687Z"
+      }
+    ],
+    "metadata": {
+      "version": "1.0.0",
+      "lastModified": "2026-12-10T17:18:55.688Z",
+      "taskCount": 1,
+      "completedCount": 1,
+      "tags": [
+        "blog-post-shadow-dom"
+      ]
+    }
   }
 }
