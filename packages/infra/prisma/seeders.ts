@@ -40,6 +40,18 @@ export const ID = {
     prisma: '20000000-0000-4000-8000-000000000021',
     supabase: '20000000-0000-4000-8000-000000000022',
     sass: '20000000-0000-4000-8000-000000000023',
+    softwareArchitecture: '20000000-0000-4000-8000-000000000024',
+    systemsIntegration: '20000000-0000-4000-8000-000000000025',
+    apiIntegration: '20000000-0000-4000-8000-000000000026',
+    webPerformance: '20000000-0000-4000-8000-000000000027',
+    frontendArchitecture: '20000000-0000-4000-8000-000000000028',
+    express: '20000000-0000-4000-8000-000000000029',
+    restApis: '20000000-0000-4000-8000-000000000030',
+    sentry: '20000000-0000-4000-8000-000000000031',
+    materialUi: '20000000-0000-4000-8000-000000000032',
+    stateManagement: '20000000-0000-4000-8000-000000000033',
+    redux: '20000000-0000-4000-8000-000000000034',
+    formik: '20000000-0000-4000-8000-000000000035',
   },
   projects: {
     portfolio: '30000000-0000-4000-8000-000000000001',
@@ -210,6 +222,98 @@ export async function seedSkills(db: PrismaClient): Promise<void> {
       description: loc('Sass', 'Sass'),
     },
     {
+      id: ID.skills.softwareArchitecture,
+      icon: 'mdi:sitemap-outline',
+      type: 'TECHNOLOGY' as const,
+      description: loc(
+        'Software Architecture',
+        'Arquitetura de Software',
+        'Arquitectura de Software',
+      ),
+    },
+    {
+      id: ID.skills.systemsIntegration,
+      icon: 'mdi:transit-connection-variant',
+      type: 'TECHNOLOGY' as const,
+      description: loc(
+        'Systems Integration',
+        'Integração de Sistemas',
+        'Integración de Sistemas',
+      ),
+    },
+    {
+      id: ID.skills.apiIntegration,
+      icon: 'mdi:api',
+      type: 'TECHNOLOGY' as const,
+      description: loc(
+        'API Integration',
+        'Integração de APIs',
+        'Integración de APIs',
+      ),
+    },
+    {
+      id: ID.skills.webPerformance,
+      icon: 'mdi:speedometer',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Web Performance', 'Performance Web', 'Rendimiento Web'),
+    },
+    {
+      id: ID.skills.frontendArchitecture,
+      icon: 'mdi:layers-outline',
+      type: 'TECHNOLOGY' as const,
+      description: loc(
+        'Front-end Architecture',
+        'Arquitetura Front-end',
+        'Arquitectura Front-end',
+      ),
+    },
+    {
+      id: ID.skills.express,
+      icon: 'simple-icons:express',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Express.js', 'Express.js', 'Express.js'),
+    },
+    {
+      id: ID.skills.restApis,
+      icon: 'mdi:code-json',
+      type: 'TECHNOLOGY' as const,
+      description: loc('REST APIs', 'APIs REST', 'APIs REST'),
+    },
+    {
+      id: ID.skills.sentry,
+      icon: 'logos:sentry-icon',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Sentry', 'Sentry', 'Sentry'),
+    },
+    {
+      id: ID.skills.materialUi,
+      icon: 'logos:material-ui',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Material UI', 'Material UI', 'Material UI'),
+    },
+    {
+      id: ID.skills.stateManagement,
+      icon: 'mdi:state-machine',
+      type: 'TECHNOLOGY' as const,
+      description: loc(
+        'State Management',
+        'Gerenciamento de Estado',
+        'Gestión de Estado',
+      ),
+    },
+    {
+      id: ID.skills.redux,
+      icon: 'logos:redux',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Redux', 'Redux', 'Redux'),
+    },
+    {
+      id: ID.skills.formik,
+      icon: 'simple-icons:formik',
+      type: 'TECHNOLOGY' as const,
+      description: loc('Formik', 'Formik', 'Formik'),
+    },
+    {
       id: ID.skills.communication,
       icon: 'mdi:comment-text',
       type: 'SOFT' as const,
@@ -240,9 +344,9 @@ const PROFILE_HEADLINE = loc(
 );
 
 const PROFILE_BIO = loc(
-  "I'm a Fullstack Engineer with over 6 years of experience specialized in React, Next.js, TypeScript, Node.js, and front-end architecture, focused on building maintainable, accessible, and production-ready web applications — especially projects involving complex UI state, design systems, API integrations, and clear architectural boundaries.\n\nOver the past few years, I've worked on B2B platforms, embeddable widgets, Shopify apps, AI-powered interfaces, dynamic survey builders, and real-time workflow integrations. My work includes a B2B e-commerce platform with ~2,000 SKUs, an AI chatbot widget connected to a network of 800+ golf course clients, a survey builder rewrite delivered in three weeks, and a public technical portfolio with ~100 test files, 88 WCAG issues resolved, three-language internationalization, technical SEO, and Clean Architecture/DDD concepts.\n\nPassionate about product-oriented environments, I focus on architecture, UX, and quality to deliver impactful results.\n\nI'm currently a Senior Fullstack Software Engineer at Stefanini, on a Miami-based team building investment products for Brazilian clients in the United States, working with TypeScript, React, and Node.js.",
-  'Sou Engenheiro Fullstack com mais de 6 anos de experiência especializado em React, Next.js, TypeScript, Node.js e arquitetura frontend, focado em construir aplicações web sustentáveis, acessíveis e prontas para produção — especialmente projetos que envolvem estado de UI complexo, design systems, integrações de API e limites arquiteturais claros.\n\nNos últimos anos, trabalhei com plataformas B2B, widgets incorporáveis, apps Shopify, interfaces com IA, construtores de pesquisas dinâmicos e integrações de workflow em tempo real. Meu trabalho inclui uma plataforma B2B de e-commerce com ~2.000 SKUs, um widget de chatbot de IA conectado a uma rede de mais de 800 clientes de campos de golfe, a reescrita de um survey builder entregue em três semanas, e um portfólio técnico público com ~100 arquivos de teste, 88 problemas de WCAG resolvidos, internacionalização em três idiomas, SEO técnico e conceitos de Clean Architecture/DDD.\n\nApaixonado por ambientes orientados a produto, foco em arquitetura, UX e qualidade para entregar resultados de impacto.\n\nAtualmente sou Engenheiro de Software Fullstack Sênior na Stefanini, em um time baseado em Miami que constrói produtos de investimento para clientes brasileiros nos Estados Unidos, trabalhando com TypeScript, React e Node.js.',
-  'Soy Ingeniero Fullstack con más de 6 años de experiencia especializado en React, Next.js, TypeScript, Node.js y arquitectura frontend, enfocado en construir aplicaciones web mantenibles, accesibles y listas para producción — especialmente proyectos que involucran estado de UI complejo, design systems, integraciones de API y límites arquitectónicos claros.\n\nEn los últimos años, trabajé en plataformas B2B, widgets embebibles, apps de Shopify, interfaces con IA, constructores de encuestas dinámicos e integraciones de flujo de trabajo en tiempo real. Mi trabajo incluye una plataforma B2B de e-commerce con ~2.000 SKUs, un widget de chatbot de IA conectado a una red de más de 800 clientes de campos de golf, la reescritura de un survey builder entregada en tres semanas, y un portafolio técnico público con ~100 archivos de prueba, 88 problemas de WCAG resueltos, internacionalización en tres idiomas, SEO técnico y conceptos de Clean Architecture/DDD.\n\nApasionado por los entornos orientados al producto, me enfoco en arquitectura, UX y calidad para entregar resultados de impacto.\n\nActualmente soy Ingeniero de Software Fullstack Senior en Stefanini, en un equipo con sede en Miami que construye productos de inversión para clientes brasileños en Estados Unidos, trabajando con TypeScript, React y Node.js.',
+  "I'm a Fullstack Engineer with over 6 years of experience specialized in React, Next.js, TypeScript, Node.js, and front-end architecture, focused on building maintainable, accessible, and production-ready web applications — especially projects involving complex UI state, design systems, API integrations, and clear architectural boundaries.\n\nOver the past few years, I've worked on B2B platforms, embeddable widgets, Shopify apps, AI-powered interfaces, dynamic survey builders, and real-time workflow integrations. My work includes a B2B e-commerce platform with ~2,000 SKUs, an AI chatbot widget connected to a network of 800+ golf course clients, a survey builder rewrite delivered in three weeks, and a public technical portfolio with ~100 test files, 88 WCAG issues resolved, three-language internationalization, technical SEO, and Clean Architecture/DDD concepts.\n\nPassionate about product-oriented environments, I focus on architecture, UX, and quality to deliver impactful results.\n\nI'm currently a Senior Fullstack Software Engineer at Stefanini, working with a Miami-based team on banking and investment solutions for the U.S. market, where I built a TypeScript/Node.js service that keeps customer data in sync between a core banking platform and a U.S. fintech provider.",
+  'Sou Engenheiro Fullstack com mais de 6 anos de experiência especializado em React, Next.js, TypeScript, Node.js e arquitetura frontend, focado em construir aplicações web sustentáveis, acessíveis e prontas para produção — especialmente projetos que envolvem estado de UI complexo, design systems, integrações de API e limites arquiteturais claros.\n\nNos últimos anos, trabalhei com plataformas B2B, widgets incorporáveis, apps Shopify, interfaces com IA, construtores de pesquisas dinâmicos e integrações de workflow em tempo real. Meu trabalho inclui uma plataforma B2B de e-commerce com ~2.000 SKUs, um widget de chatbot de IA conectado a uma rede de mais de 800 clientes de campos de golfe, a reescrita de um survey builder entregue em três semanas, e um portfólio técnico público com ~100 arquivos de teste, 88 problemas de WCAG resolvidos, internacionalização em três idiomas, SEO técnico e conceitos de Clean Architecture/DDD.\n\nApaixonado por ambientes orientados a produto, foco em arquitetura, UX e qualidade para entregar resultados de impacto.\n\nAtualmente sou Engenheiro de Software Fullstack Sênior na Stefanini, em um time baseado em Miami que trabalha em soluções bancárias e de investimento para o mercado norte-americano, onde construí um serviço em TypeScript/Node.js que mantém os dados de clientes sincronizados entre uma plataforma de core banking e um provedor de fintech norte-americano.',
+  'Soy Ingeniero Fullstack con más de 6 años de experiencia especializado en React, Next.js, TypeScript, Node.js y arquitectura frontend, enfocado en construir aplicaciones web mantenibles, accesibles y listas para producción — especialmente proyectos que involucran estado de UI complejo, design systems, integraciones de API y límites arquitectónicos claros.\n\nEn los últimos años, trabajé en plataformas B2B, widgets embebibles, apps de Shopify, interfaces con IA, constructores de encuestas dinámicos e integraciones de flujo de trabajo en tiempo real. Mi trabajo incluye una plataforma B2B de e-commerce con ~2.000 SKUs, un widget de chatbot de IA conectado a una red de más de 800 clientes de campos de golf, la reescritura de un survey builder entregada en tres semanas, y un portafolio técnico público con ~100 archivos de prueba, 88 problemas de WCAG resueltos, internacionalización en tres idiomas, SEO técnico y conceptos de Clean Architecture/DDD.\n\nApasionado por los entornos orientados al producto, me enfoco en arquitectura, UX y calidad para entregar resultados de impacto.\n\nActualmente soy Ingeniero de Software Fullstack Senior en Stefanini, en un equipo con sede en Miami que trabaja en soluciones bancarias y de inversión para el mercado estadounidense, donde construí un servicio en TypeScript/Node.js que mantiene sincronizados los datos de clientes entre una plataforma de core bancario y un proveedor fintech estadounidense.',
 );
 
 export async function seedProfile(db: PrismaClient): Promise<void> {
@@ -254,20 +358,32 @@ export async function seedProfile(db: PrismaClient): Promise<void> {
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/profile/images/hero-landing-page.webp',
       headline: PROFILE_HEADLINE,
       bio: PROFILE_BIO,
-      photoAlt: loc('Professional Picture 1 of Wallace Ferreira', 'Foto profissional 1 de Wallace Ferreira', 'Foto profesional 1 de Wallace Ferreira'),
+      photoAlt: loc(
+        'Professional Picture 1 of Wallace Ferreira',
+        'Foto profissional 1 de Wallace Ferreira',
+        'Foto profesional 1 de Wallace Ferreira',
+      ),
       stats: {
         deleteMany: {},
         create: [
           {
             id: ID.stats.experience,
-            label: loc('Years of experience', 'Anos de experiência', 'Años de experiencia'),
+            label: loc(
+              'Years of experience',
+              'Anos de experiência',
+              'Años de experiencia',
+            ),
             value: '6+',
             icon: 'mdi:briefcase-clock',
             order: 0,
           },
           {
             id: ID.stats.projects,
-            label: loc('Projects delivered', 'Projetos entregues', 'Proyectos entregados'),
+            label: loc(
+              'Projects delivered',
+              'Projetos entregues',
+              'Proyectos entregados',
+            ),
             value: '20+',
             icon: 'mdi:rocket-launch',
             order: 1,
@@ -313,19 +429,31 @@ export async function seedProfile(db: PrismaClient): Promise<void> {
       bio: PROFILE_BIO,
       photoUrl:
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/profile/images/hero-landing-page.webp',
-      photoAlt: loc('Professional Picture 1 of Wallace Ferreira', 'Foto profissional 1 de Wallace Ferreira', 'Foto profesional 1 de Wallace Ferreira'),
+      photoAlt: loc(
+        'Professional Picture 1 of Wallace Ferreira',
+        'Foto profissional 1 de Wallace Ferreira',
+        'Foto profesional 1 de Wallace Ferreira',
+      ),
       stats: {
         create: [
           {
             id: ID.stats.experience,
-            label: loc('Years of experience', 'Anos de experiência', 'Años de experiencia'),
+            label: loc(
+              'Years of experience',
+              'Anos de experiência',
+              'Años de experiencia',
+            ),
             value: '6+',
             icon: 'mdi:briefcase-clock',
             order: 0,
           },
           {
             id: ID.stats.projects,
-            label: loc('Projects delivered', 'Projetos entregues', 'Proyectos entregados'),
+            label: loc(
+              'Projects delivered',
+              'Projetos entregues',
+              'Proyectos entregados',
+            ),
             value: '20+',
             icon: 'mdi:rocket-launch',
             order: 1,
@@ -386,7 +514,11 @@ export async function seedProjects(db: PrismaClient): Promise<void> {
         'Thumbnail do Portfólio Pessoal',
         'Thumbnail del Portafolio Personal',
       ),
-      title: loc('Personal Portfolio', 'Portfólio Pessoal', 'Portafolio Personal'),
+      title: loc(
+        'Personal Portfolio',
+        'Portfólio Pessoal',
+        'Portafolio Personal',
+      ),
       caption: loc(
         'A full-stack portfolio built with Next.js, DDD, and Clean Architecture in a Turborepo monorepo.',
         'Portfólio full-stack construído com Next.js, DDD e Arquitetura Limpa em um monorepo Turborepo.',
@@ -817,7 +949,11 @@ Los errores de dominio nunca lanzan excepción. El ==patrón Either== propaga \`
         'Plataforma B2B TC Representações: loja atacadista restrita para materiais de construção',
         'Plataforma B2B TC Representações: tienda mayorista restringida para materiales de construcción',
       ),
-      title: loc('B2B E-Commerce Platform', 'Plataforma B2B de E-Commerce', 'Plataforma B2B de E-Commerce'),
+      title: loc(
+        'B2B E-Commerce Platform',
+        'Plataforma B2B de E-Commerce',
+        'Plataforma B2B de E-Commerce',
+      ),
       caption: loc(
         'Full-stack B2B platform for construction materials, built with Clean Architecture, React, and Node.js, from greenfield to production.',
         'Plataforma B2B full-stack para materiais de construção, com Arquitetura Limpa, React e Node.js, do zero à produção.',
@@ -1147,7 +1283,11 @@ La compatibilidad retroactiva fue el principal driver de diseño: la nueva UI de
         'Thumbnail do app Buyr para Shopify',
         'Thumbnail de la app Buyr para Shopify',
       ),
-      title: loc('Buyr: Shopify App', 'Buyr: App para Shopify', 'Buyr: App para Shopify'),
+      title: loc(
+        'Buyr: Shopify App',
+        'Buyr: App para Shopify',
+        'Buyr: App para Shopify',
+      ),
       caption: loc(
         'A public Shopify app with AI-powered offer negotiation, built across storefront and merchant admin with a focus on performance, isolation, and polish.',
         'App público da Shopify com negociação de ofertas por IA, construído no storefront e no admin do merchant com foco em performance, isolamento e polimento.',
@@ -1568,7 +1708,11 @@ CSS Modules con alcance via Vite aisló los estilos del widget de cualquier tema
         'React MQTT Workflow Manager: biblioteca open-source para o ecossistema Flow Build',
         'React MQTT Workflow Manager: biblioteca de código abierto para el ecosistema Flow Build',
       ),
-      title: loc('React MQTT Workflow Manager', 'React MQTT Workflow Manager', 'React MQTT Workflow Manager'),
+      title: loc(
+        'React MQTT Workflow Manager',
+        'React MQTT Workflow Manager',
+        'React MQTT Workflow Manager',
+      ),
       caption: loc(
         'Open-source React library built for the Flow Build ecosystem, wrapping MQTT event subscriptions behind a hooks-based API and published to npm.',
         'Biblioteca React open-source construída para o ecossistema Flow Build, encapsulando assinaturas de eventos MQTT em uma API baseada em hooks publicada no npm.',
@@ -1648,7 +1792,8 @@ Construida y ==publicada en npm== como el único punto de integración MQTT para
       featured: false,
       status: 'PUBLISHED' as const,
       weight: 40,
-      repositoryUrl: 'https://github.com/flow-build/react-mqtt-workflow-manager',
+      repositoryUrl:
+        'https://github.com/flow-build/react-mqtt-workflow-manager',
       periodStart: new Date('2023-02-01'),
       periodEnd: new Date('2023-03-01'),
       skillIds: [ID.skills.typescript, ID.skills.react],
@@ -1688,7 +1833,7 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
   const experiences = [
     {
       id: ID.experiences.stefanini,
-      company: loc('Stefanini', 'Stefanini'),
+      company: loc('Stefanini Brasil', 'Stefanini Brasil'),
       position: loc(
         'Senior Fullstack Software Engineer',
         'Senior Fullstack Software Engineer',
@@ -1699,9 +1844,9 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
         'São Paulo, Brasil',
       ),
       description: loc(
-        'Fullstack engineer on a Miami-based team serving a major Brazilian bank, building investment products for Brazilian clients in the United States.',
-        'Engenheiro fullstack em uma célula de um grande banco brasileiro sediada em Miami, construindo produtos de investimento para clientes brasileiros nos Estados Unidos.',
-        'Ingeniero fullstack en una célula de un gran banco brasileño con sede en Miami, construyendo productos de inversión para clientes brasileños en Estados Unidos.',
+        "Senior Fullstack Software Engineer working with a Miami-based engineering team on banking and investment solutions for the U.S. market.\n\n- Designed and developed a TypeScript/Node.js service from scratch to synchronize customer data between a core banking platform and a U.S. fintech provider.\n- Implemented incremental synchronization through change detection, updating only customer records with relevant modifications and avoiding unnecessary external API calls.\n- Engineered fault-tolerant processing with retry strategies, failure isolation, and data integrity safeguards to handle unreliable external integrations.\n- Owned the service's technical delivery, including architecture decisions, automated testing, containerization, and CI/CD pipelines for non-production environments.",
+        'Engenheiro de Software Fullstack Sênior em um time de engenharia baseado em Miami, trabalhando em soluções bancárias e de investimento para o mercado norte-americano.\n\n- Projetou e desenvolveu do zero um serviço em TypeScript/Node.js para sincronizar dados de clientes entre uma plataforma de core banking e um provedor de fintech norte-americano.\n- Implementou sincronização incremental por detecção de mudanças, atualizando apenas os registros de clientes com alterações relevantes e evitando chamadas desnecessárias a APIs externas.\n- Construiu um processamento tolerante a falhas, com estratégias de retry, isolamento de falhas e salvaguardas de integridade de dados para lidar com integrações externas instáveis.\n- Foi responsável pela entrega técnica do serviço, incluindo decisões de arquitetura, testes automatizados, containerização e pipelines de CI/CD para ambientes não produtivos.',
+        'Ingeniero de Software Fullstack Senior en un equipo de ingeniería con sede en Miami, trabajando en soluciones bancarias y de inversión para el mercado estadounidense.\n\n- Diseñó y desarrolló desde cero un servicio en TypeScript/Node.js para sincronizar datos de clientes entre una plataforma de core bancario y un proveedor fintech estadounidense.\n- Implementó sincronización incremental mediante detección de cambios, actualizando solo los registros de clientes con modificaciones relevantes y evitando llamadas innecesarias a APIs externas.\n- Construyó un procesamiento tolerante a fallos, con estrategias de reintento, aislamiento de fallos y salvaguardas de integridad de datos para manejar integraciones externas poco confiables.\n- Fue responsable de la entrega técnica del servicio, incluyendo decisiones de arquitectura, pruebas automatizadas, contenedorización y pipelines de CI/CD para entornos no productivos.',
       ),
       logoUrl:
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/site/experiences/stefanini_logo.webp',
@@ -1710,7 +1855,13 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
       locationType: 'REMOTE' as const,
       startAt: new Date('2026-09-14'),
       endAt: null,
-      skillIds: [ID.skills.typescript, ID.skills.react, ID.skills.nodejs],
+      skillIds: [
+        ID.skills.softwareArchitecture,
+        ID.skills.systemsIntegration,
+        ID.skills.typescript,
+        ID.skills.nodejs,
+        ID.skills.apiIntegration,
+      ],
     },
     {
       id: ID.experiences.fdte_current,
@@ -1719,11 +1870,15 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
         'FDTE - Fundação para o Desenvolvimento Tecnológico da Engenharia',
       ),
       position: loc('Frontend Software Engineer', 'Frontend Software Engineer'),
-      location: loc('São Paulo, Brazil', 'São Paulo, Brasil', 'São Paulo, Brasil'),
+      location: loc(
+        'São Paulo, Brazil',
+        'São Paulo, Brasil',
+        'São Paulo, Brasil',
+      ),
       description: loc(
-        '- Architected and built an embeddable AI chatbot widget using React, Vite, and TypeScript, delivered via script tag to run across client websites without depending on the host application stack.\n- Integrated the AI assistant with backend services to support tee time availability, waitlist flows, and FAQ interactions, contributing to a product used across a network of 800+ golf course clients.\n- Rebuilt a compiled vanilla JavaScript animation system into a state-driven React and Framer Motion implementation for a Shopify app, improving maintainability across multiple buyer offer states.\n- Diagnosed CSS leakage issues across unpredictable Shopify storefront themes and implemented Shadow DOM isolation, reducing integration risk and making the widget more reliable across merchant stores.\n- Contributed across storefront and merchant admin experiences using React, TypeScript, Vite, Shopify Polaris, App Bridge, and Theme App Extensions, helping deliver the MVP within a fixed deadline in a distributed Brazil/US team.',
-        '- Arquitetou e construiu um widget de chatbot de IA incorporável usando React, Vite e TypeScript, entregue via script tag para rodar em sites de clientes sem depender do stack da aplicação hospedeira.\n- Integrou o assistente de IA a serviços de backend para suportar disponibilidade de horários, filas de espera e interações de FAQ, contribuindo para um produto usado em uma rede de mais de 800 clientes de campos de golfe.\n- Reconstruiu um sistema de animação em JavaScript vanilla compilado como uma implementação orientada a estado com React e Framer Motion para um app Shopify, melhorando a manutenibilidade em múltiplos estados de oferta ao comprador.\n- Diagnosticou vazamentos de CSS entre temas imprevisíveis de storefronts Shopify e implementou isolamento via Shadow DOM, reduzindo o risco de integração e tornando o widget mais confiável entre lojas de merchants.\n- Contribuiu em experiências de storefront e admin do merchant usando React, TypeScript, Vite, Shopify Polaris, App Bridge e Theme App Extensions, ajudando a entregar o MVP dentro de um prazo fixo em um time distribuído Brasil/EUA.',
-        '- Arquitectó y construyó un widget de chatbot de IA embebible usando React, Vite y TypeScript, entregado vía script tag para funcionar en sitios de clientes sin depender del stack de la aplicación anfitriona.\n- Integró el asistente de IA con servicios backend para soportar disponibilidad de horarios, listas de espera e interacciones de FAQ, contribuyendo a un producto usado en una red de más de 800 clientes de campos de golf.\n- Reconstruyó un sistema de animación en JavaScript vanilla compilado como una implementación orientada a estado con React y Framer Motion para una app de Shopify, mejorando la mantenibilidad en múltiples estados de oferta al comprador.\n- Diagnosticó fugas de CSS entre temas impredecibles de storefronts de Shopify e implementó aislamiento con Shadow DOM, reduciendo el riesgo de integración y haciendo el widget más confiable entre tiendas de comerciantes.\n- Contribuyó en experiencias de storefront y admin del comerciante usando React, TypeScript, Vite, Shopify Polaris, App Bridge y Theme App Extensions, ayudando a entregar el MVP dentro de un plazo fijo en un equipo distribuido Brasil/EE.UU.',
+        'Frontend Software Engineer working on AI-powered and e-commerce products for U.S.-based clients, collaborating with distributed engineering and product teams.\n\n- Architected and developed an embeddable AI-powered chatbot for Noteefy, a U.S. golf technology platform serving a network of 800+ golf courses. Built a framework-independent integration approach that enables the assistant to run across client websites through a simple script.\n- Developed conversational experiences for tee-time searches, waitlist management, and customer support, integrating the chatbot with backend services and dynamic forms.\n- Contributed to the development of a Shopify e-commerce application, working across storefront experiences, merchant-facing tools, and product integrations to support the delivery of its MVP.\n- Resolved complex integration challenges across Shopify storefronts, introducing Shadow DOM isolation to prevent styling conflicts and rebuilding an animation system to improve maintainability.\n- Collaborated directly with Product Owners, designers, and U.S.-based stakeholders to refine requirements, influence technical decisions, and deliver product features aligned with business needs.',
+        'Engenheiro de Software Frontend atuando em produtos de IA e e-commerce para clientes dos Estados Unidos, colaborando com times distribuídos de engenharia e produto.\n\n- Arquitetou e desenvolveu um chatbot com IA incorporável para a Noteefy, uma plataforma norte-americana de tecnologia para golfe que atende uma rede de mais de 800 campos. Criou uma abordagem de integração independente de framework, que permite ao assistente rodar em sites de clientes por meio de um simples script.\n- Desenvolveu experiências conversacionais para busca de horários (tee times), gestão de lista de espera e atendimento ao cliente, integrando o chatbot a serviços de backend e formulários dinâmicos.\n- Contribuiu para o desenvolvimento de uma aplicação de e-commerce na Shopify, atuando em experiências de storefront, ferramentas para merchants e integrações de produto para viabilizar a entrega do MVP.\n- Resolveu desafios complexos de integração entre storefronts Shopify, introduzindo isolamento via Shadow DOM para evitar conflitos de estilo e reconstruindo um sistema de animações para melhorar a manutenibilidade.\n- Colaborou diretamente com Product Owners, designers e stakeholders dos Estados Unidos para refinar requisitos, influenciar decisões técnicas e entregar funcionalidades alinhadas às necessidades do negócio.',
+        'Ingeniero de Software Frontend trabajando en productos de IA y e-commerce para clientes de Estados Unidos, colaborando con equipos distribuidos de ingeniería y producto.\n\n- Arquitectó y desarrolló un chatbot con IA embebible para Noteefy, una plataforma estadounidense de tecnología para golf que atiende a una red de más de 800 campos. Creó un enfoque de integración independiente del framework que permite al asistente funcionar en sitios de clientes mediante un simple script.\n- Desarrolló experiencias conversacionales para búsqueda de horarios (tee times), gestión de listas de espera y atención al cliente, integrando el chatbot con servicios backend y formularios dinámicos.\n- Contribuyó al desarrollo de una aplicación de e-commerce en Shopify, trabajando en experiencias de storefront, herramientas para comerciantes e integraciones de producto para apoyar la entrega de su MVP.\n- Resolvió desafíos complejos de integración en storefronts de Shopify, introduciendo aislamiento con Shadow DOM para evitar conflictos de estilos y reconstruyendo un sistema de animaciones para mejorar la mantenibilidad.\n- Colaboró directamente con Product Owners, diseñadores y stakeholders de Estados Unidos para refinar requisitos, influir en decisiones técnicas y entregar funcionalidades alineadas con las necesidades del negocio.',
       ),
       logoUrl:
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/site/experiences/fdte_logo.webp',
@@ -1733,13 +1888,16 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
       startAt: new Date('2024-10-01'),
       endAt: new Date('2026-05-31'),
       skillIds: [
-        ID.skills.typescript,
+        ID.skills.webPerformance,
+        ID.skills.apiIntegration,
         ID.skills.react,
-        ID.skills.nextjs,
-        ID.skills.tailwindcss,
-        ID.skills.accessibility,
         ID.skills.shopify,
-        ID.skills.leadership,
+        ID.skills.nextjs,
+        ID.skills.typescript,
+        ID.skills.frontendArchitecture,
+        ID.skills.vite,
+        ID.skills.framerMotion,
+        ID.skills.designSystems,
       ],
     },
     {
@@ -1749,38 +1907,51 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
         'Fullstack Software Engineer',
         'Fullstack Software Engineer',
       ),
-      location: loc('São Paulo, Brazil', 'São Paulo, Brasil', 'São Paulo, Brasil'),
+      location: loc(
+        'São Paulo, Brazil',
+        'São Paulo, Brasil',
+        'São Paulo, Brasil',
+      ),
       description: loc(
-        '- Built a full-stack B2B e-commerce platform from greenfield to production using React, TypeScript, Node.js, Express, PostgreSQL, Docker, and AWS, covering both the public institutional website and the private retailer storefront.\n- Designed and implemented a gated B2B access flow with email confirmation, manual retailer approval, and authenticated catalog access, protecting negotiated pricing from public visibility and competitors.\n- Developed a custom B2B pricing engine to calculate customer-specific quotes at request time, supporting more complex commercial rules than a traditional public e-commerce flow.\n- Implemented catalog and quote workflows for approximately 2,000 SKUs across 6 represented brands, including bulk product import, cart, quote generation, order flow, and automatic quote expiration.\n- Deployed a containerized Node.js/PostgreSQL application on AWS, using S3 and CloudFront for product image delivery and Sentry for production monitoring.',
-        '- Construiu uma plataforma B2B de e-commerce full-stack do zero à produção usando React, TypeScript, Node.js, Express, PostgreSQL, Docker e AWS, cobrindo tanto o site institucional público quanto a storefront privada para revendedores.\n- Projetou e implementou um fluxo de acesso B2B com confirmação por e-mail, aprovação manual do revendedor e acesso autenticado ao catálogo, protegendo preços negociados de visibilidade pública e concorrentes.\n- Desenvolveu um motor de precificação B2B customizado para calcular orçamentos específicos por cliente no momento da solicitação, suportando regras comerciais mais complexas do que um fluxo tradicional de e-commerce público.\n- Implementou fluxos de catálogo e orçamento para aproximadamente 2.000 SKUs de 6 marcas representadas, incluindo importação em massa de produtos, carrinho, geração de orçamento, fluxo de pedido e expiração automática de orçamentos.\n- Fez o deploy de uma aplicação Node.js/PostgreSQL containerizada na AWS, usando S3 e CloudFront para entrega de imagens de produto e Sentry para monitoramento em produção.',
-        '- Construyó una plataforma B2B de e-commerce full-stack desde cero hasta producción usando React, TypeScript, Node.js, Express, PostgreSQL, Docker y AWS, cubriendo tanto el sitio institucional público como el storefront privado para minoristas.\n- Diseñó e implementó un flujo de acceso B2B con confirmación por correo electrónico, aprobación manual del minorista y acceso autenticado al catálogo, protegiendo los precios negociados de la visibilidad pública y de la competencia.\n- Desarrolló un motor de precificación B2B personalizado para calcular cotizaciones específicas por cliente al momento de la solicitud, soportando reglas comerciales más complejas que un flujo tradicional de e-commerce público.\n- Implementó flujos de catálogo y cotización para aproximadamente 2.000 SKUs de 6 marcas representadas, incluyendo importación masiva de productos, carrito, generación de cotizaciones, flujo de pedidos y expiración automática de cotizaciones.\n- Desplegó una aplicación Node.js/PostgreSQL containerizada en AWS, usando S3 y CloudFront para la entrega de imágenes de producto y Sentry para el monitoreo en producción.',
+        "Fullstack Software Engineer responsible for the end-to-end development of a B2B e-commerce platform for the construction materials industry.\n\n- Independently designed and developed a full-stack e-commerce platform supporting approximately 2,000 products across six brands, combining a public corporate website with a private B2B portal for retailers.\n- Built a custom B2B pricing and quotation system supporting customer-specific pricing, automated quote generation, and commercial rules tailored to the client's business model.\n- Implemented retailer onboarding and approval workflows, restricting catalog access and protecting negotiated pricing from public visibility.\n- Designed and delivered the application's frontend, backend, database, and cloud infrastructure, taking ownership of the technical solution from architecture to deployment.\n- Worked directly with the client to translate commercial needs into software requirements, negotiate scope changes, and evolve the product throughout its development lifecycle.",
+        'Engenheiro de Software Fullstack responsável pelo desenvolvimento ponta a ponta de uma plataforma de e-commerce B2B para a indústria de materiais de construção.\n\n- Projetou e desenvolveu de forma independente uma plataforma de e-commerce full-stack com aproximadamente 2.000 produtos de seis marcas, combinando um site institucional público com um portal B2B privado para revendedores.\n- Construiu um sistema customizado de precificação e orçamentos B2B, com preços específicos por cliente, geração automática de orçamentos e regras comerciais adaptadas ao modelo de negócio do cliente.\n- Implementou fluxos de cadastro e aprovação de revendedores, restringindo o acesso ao catálogo e protegendo os preços negociados da visibilidade pública.\n- Projetou e entregou o frontend, o backend, o banco de dados e a infraestrutura em nuvem da aplicação, assumindo a solução técnica da arquitetura ao deploy.\n- Trabalhou diretamente com o cliente para traduzir necessidades comerciais em requisitos de software, negociar mudanças de escopo e evoluir o produto ao longo de todo o ciclo de desenvolvimento.',
+        'Ingeniero de Software Fullstack responsable del desarrollo de punta a punta de una plataforma de e-commerce B2B para la industria de materiales de construcción.\n\n- Diseñó y desarrolló de forma independiente una plataforma de e-commerce full-stack con aproximadamente 2.000 productos de seis marcas, combinando un sitio institucional público con un portal B2B privado para minoristas.\n- Construyó un sistema personalizado de precios y cotizaciones B2B, con precios específicos por cliente, generación automática de cotizaciones y reglas comerciales adaptadas al modelo de negocio del cliente.\n- Implementó flujos de registro y aprobación de minoristas, restringiendo el acceso al catálogo y protegiendo los precios negociados de la visibilidad pública.\n- Diseñó y entregó el frontend, el backend, la base de datos y la infraestructura en la nube de la aplicación, asumiendo la solución técnica desde la arquitectura hasta el despliegue.\n- Trabajó directamente con el cliente para traducir necesidades comerciales en requisitos de software, negociar cambios de alcance y evolucionar el producto a lo largo de todo su ciclo de desarrollo.',
       ),
       logoUrl: 'https://placehold.co/80x80/1e293b/34d399?text=WESF',
-      logoAlt: loc('WESF IT Services logo', 'Logo da WESF IT Services', 'Logo de WESF IT Services'),
-      employmentType: 'FULL_TIME' as const,
+      logoAlt: loc(
+        'WESF IT Services logo',
+        'Logo da WESF IT Services',
+        'Logo de WESF IT Services',
+      ),
+      employmentType: 'FREELANCE' as const,
       locationType: 'REMOTE' as const,
       startAt: new Date('2023-09-01'),
       endAt: new Date('2024-04-30'),
       skillIds: [
-        ID.skills.typescript,
-        ID.skills.react,
-        ID.skills.nodejs,
-        ID.skills.nestjs,
         ID.skills.postgresql,
         ID.skills.aws,
-        ID.skills.tailwindcss,
-        ID.skills.designSystems,
+        ID.skills.react,
+        ID.skills.typescript,
+        ID.skills.docker,
+        ID.skills.express,
+        ID.skills.nodejs,
+        ID.skills.restApis,
+        ID.skills.sentry,
       ],
     },
     {
       id: ID.experiences.galaxies,
       company: loc('Galaxies', 'Galaxies'),
       position: loc('Frontend Software Engineer', 'Frontend Software Engineer'),
-      location: loc('São Paulo, Brazil', 'São Paulo, Brasil', 'São Paulo, Brasil'),
+      location: loc(
+        'São Paulo, Brazil',
+        'São Paulo, Brasil',
+        'São Paulo, Brasil',
+      ),
       description: loc(
-        '- Owned the full rewrite of a dynamic survey builder from v1 to v2 in three weeks using React, TypeScript, GraphQL, and Material UI, delivering the new version to production within the agreed deadline.\n- Preserved full backward compatibility with legacy survey schemas, allowing existing forms to keep loading correctly without requiring data migration or downstream renderer changes.\n- Redesigned the form state management model to track only the active editing scope instead of keeping the entire form in memory, improving maintainability and performance for complex surveys.\n- Rebuilt the survey creation experience with a simpler and more predictable structure, enabling administrators to configure surveys independently without relying on the original developer.\n- Applied patterns from previous complex form-building experience to balance flexibility, usability, and technical simplicity under a tight delivery window.',
-        '- Liderou a reescrita completa de um construtor de pesquisas (survey builder) da v1 para a v2 em três semanas usando React, TypeScript, GraphQL e Material UI, entregando a nova versão em produção dentro do prazo acordado.\n- Preservou total compatibilidade retroativa com schemas legados de pesquisas, permitindo que formulários existentes continuassem carregando corretamente sem exigir migração de dados ou mudanças no renderizador.\n- Redesenhou o modelo de gerenciamento de estado do formulário para rastrear apenas o escopo de edição ativo, em vez de manter todo o formulário em memória, melhorando manutenibilidade e performance em pesquisas complexas.\n- Reconstruiu a experiência de criação de pesquisas com uma estrutura mais simples e previsível, permitindo que administradores configurassem pesquisas de forma independente, sem depender do desenvolvedor original.\n- Aplicou padrões de experiências anteriores com formulários complexos para equilibrar flexibilidade, usabilidade e simplicidade técnica sob um prazo apertado.',
-        '- Lideró la reescritura completa de un constructor de encuestas (survey builder) de v1 a v2 en tres semanas usando React, TypeScript, GraphQL y Material UI, entregando la nueva versión a producción dentro del plazo acordado.\n- Preservó total compatibilidad retroactiva con esquemas legados de encuestas, permitiendo que los formularios existentes siguieran cargando correctamente sin requerir migración de datos ni cambios en el renderizador.\n- Rediseñó el modelo de gestión de estado del formulario para rastrear solo el ámbito de edición activo, en lugar de mantener todo el formulario en memoria, mejorando la mantenibilidad y el rendimiento en encuestas complejas.\n- Reconstruyó la experiencia de creación de encuestas con una estructura más simple y predecible, permitiendo a los administradores configurar encuestas de forma independiente, sin depender del desarrollador original.\n- Aplicó patrones de experiencias previas con formularios complejos para equilibrar flexibilidad, usabilidad y simplicidad técnica bajo un plazo de entrega ajustado.',
+        "Frontend Software Engineer responsible for rebuilding a dynamic survey builder for a gaming market research and analytics platform.\n\n- Designed and developed Survey Builder v2 from scratch in three weeks, enabling administrators to dynamically configure research questions, including response types, images, accessibility metadata, and internationalization.\n- Redesigned the application's state management to track only actively edited data instead of loading entire forms into memory, resolving performance issues with complex surveys.\n- Preserved full backward compatibility with existing survey schemas, allowing legacy forms to work without database migrations or changes to the downstream form renderer.\n- Built the new interface using React, TypeScript, Material UI, and GraphQL, integrating survey configuration, data retrieval, and persistence.\n- Delivered the application to production within the deadline, enabling administrators to create and manage surveys independently without relying on the original developer.",
+        'Engenheiro de Software Frontend responsável por reconstruir um construtor de pesquisas dinâmico para uma plataforma de pesquisa de mercado e analytics do setor de games.\n\n- Projetou e desenvolveu do zero o Survey Builder v2 em três semanas, permitindo que administradores configurassem dinamicamente perguntas de pesquisa, incluindo tipos de resposta, imagens, metadados de acessibilidade e internacionalização.\n- Redesenhou o gerenciamento de estado da aplicação para rastrear apenas os dados em edição, em vez de carregar formulários inteiros em memória, resolvendo problemas de performance em pesquisas complexas.\n- Preservou total compatibilidade retroativa com os schemas de pesquisa existentes, permitindo que formulários legados funcionassem sem migrações de banco de dados nem mudanças no renderizador de formulários.\n- Construiu a nova interface com React, TypeScript, Material UI e GraphQL, integrando configuração de pesquisas, consulta e persistência de dados.\n- Entregou a aplicação em produção dentro do prazo, permitindo que administradores criassem e gerenciassem pesquisas de forma independente, sem depender do desenvolvedor original.',
+        'Ingeniero de Software Frontend responsable de reconstruir un constructor de encuestas dinámico para una plataforma de investigación de mercado y analítica del sector de los videojuegos.\n\n- Diseñó y desarrolló desde cero el Survey Builder v2 en tres semanas, permitiendo a los administradores configurar dinámicamente preguntas de investigación, incluyendo tipos de respuesta, imágenes, metadatos de accesibilidad e internacionalización.\n- Rediseñó la gestión de estado de la aplicación para rastrear solo los datos en edición, en lugar de cargar formularios completos en memoria, resolviendo problemas de rendimiento en encuestas complejas.\n- Preservó total compatibilidad retroactiva con los esquemas de encuestas existentes, permitiendo que los formularios legados funcionaran sin migraciones de base de datos ni cambios en el renderizador de formularios.\n- Construyó la nueva interfaz con React, TypeScript, Material UI y GraphQL, integrando la configuración de encuestas, la consulta y la persistencia de datos.\n- Entregó la aplicación a producción dentro del plazo, permitiendo a los administradores crear y gestionar encuestas de forma independiente, sin depender del desarrollador original.',
       ),
       logoUrl:
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/site/experiences/galaxy_logo.webp',
@@ -1789,7 +1960,14 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
       locationType: 'REMOTE' as const,
       startAt: new Date('2023-10-01'),
       endAt: new Date('2023-12-31'),
-      skillIds: [ID.skills.typescript, ID.skills.react, ID.skills.graphql],
+      skillIds: [
+        ID.skills.react,
+        ID.skills.materialUi,
+        ID.skills.typescript,
+        ID.skills.graphql,
+        ID.skills.stateManagement,
+        ID.skills.frontendArchitecture,
+      ],
     },
     {
       id: ID.experiences.fdte_previous,
@@ -1798,11 +1976,15 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
         'FDTE - Fundação para o Desenvolvimento Tecnológico da Engenharia',
       ),
       position: loc('Frontend Software Engineer', 'Frontend Software Engineer'),
-      location: loc('São Paulo, Brazil', 'São Paulo, Brasil', 'São Paulo, Brasil'),
+      location: loc(
+        'São Paulo, Brazil',
+        'São Paulo, Brasil',
+        'São Paulo, Brasil',
+      ),
       description: loc(
-        '- Contributed to Fieldlink, a workflow-driven platform, by building dynamic custom forms with React, Formik, and JSON schemas, enabling client-specific data collection flows generated and rendered at runtime.\n- Rebuilt a form builder from v1 to v2, supporting nested fields, complex field types, and real-time validation while preserving compatibility with the existing custom forms schema structure.\n- Architected a React MQTT integration library based on a previous JavaScript implementation, abstracting Flow Build framework methods, broker communication, and front-end integration points into a reusable package for client applications.\n- Contributed to the rebuild of a high-impact e-commerce platform that generated millions of BRL in monthly sales, helping define the front-end architecture and build design system components for scalable product interfaces.\n- Mentored junior developers by supporting onboarding, explaining front-end patterns, reviewing implementation approaches, and helping them navigate React, TypeScript, and project-specific architecture.',
-        '- Contribuiu para o Fieldlink, uma plataforma orientada a workflows, construindo formulários dinâmicos customizados com React, Formik e JSON schemas, viabilizando fluxos de coleta de dados específicos por cliente, gerados e renderizados em tempo de execução.\n- Reconstruiu um form builder da v1 para a v2, suportando campos aninhados, tipos de campo complexos e validação em tempo real, preservando compatibilidade com a estrutura de schema de formulários existente.\n- Arquitetou uma biblioteca de integração MQTT em React baseada em uma implementação anterior em JavaScript, abstraindo métodos do framework Flow Build, comunicação com broker e pontos de integração frontend em um pacote reutilizável para aplicações de clientes.\n- Contribuiu para a reconstrução de uma plataforma de e-commerce de alto impacto que gerava milhões de reais em vendas mensais, ajudando a definir a arquitetura frontend e construir componentes de design system para interfaces de produto escaláveis.\n- Mentorou desenvolvedores juniores apoiando onboarding, explicando padrões de frontend, revisando abordagens de implementação e ajudando-os a navegar por React, TypeScript e arquitetura específica do projeto.',
-        '- Contribuyó a Fieldlink, una plataforma orientada a flujos de trabajo, construyendo formularios dinámicos personalizados con React, Formik y JSON schemas, habilitando flujos de recolección de datos específicos por cliente, generados y renderizados en tiempo de ejecución.\n- Reconstruyó un form builder de v1 a v2, soportando campos anidados, tipos de campo complejos y validación en tiempo real, preservando la compatibilidad con la estructura de esquema de formularios existente.\n- Arquitectó una biblioteca de integración MQTT en React basada en una implementación previa en JavaScript, abstrayendo métodos del framework Flow Build, comunicación con el broker y puntos de integración frontend en un paquete reutilizable para aplicaciones de clientes.\n- Contribuyó a la reconstrucción de una plataforma de e-commerce de alto impacto que generaba millones de reales en ventas mensuales, ayudando a definir la arquitectura frontend y a construir componentes de design system para interfaces de producto escalables.\n- Mentorizó a desarrolladores junior apoyando el onboarding, explicando patrones de frontend, revisando enfoques de implementación y ayudándolos a navegar React, TypeScript y la arquitectura específica del proyecto.',
+        'Frontend Software Engineer contributing to enterprise workflow platforms and large-scale e-commerce solutions.\n\n- Contributed to the modernization of an e-commerce platform generating millions of BRL in monthly sales. Proposed an event-driven frontend architecture adopted by the engineering team, developed reusable design system components, and built backend integration modules used across different parts of the platform.\n- Rebuilt a dynamic Form Builder from v1 to v2, introducing support for nested fields, complex input types, and real-time validation while preserving compatibility with existing JSON-based form schemas.\n- Developed dynamic forms for Fieldlink, a workflow-driven platform, using React, Formik, and JSON Schema to enable client-specific data collection processes with forms generated and rendered at runtime.\n- Architected and developed a reusable React integration library for the Flow Build workflow framework, abstracting MQTT communication, workflow interactions, and frontend integration into a shared package for client applications.\n- Mentored junior developers through onboarding, technical guidance, and knowledge sharing on frontend architecture, React, and TypeScript.',
+        'Engenheiro de Software Frontend contribuindo para plataformas corporativas de workflow e soluções de e-commerce de grande escala.\n\n- Contribuiu para a modernização de uma plataforma de e-commerce que gerava milhões de reais em vendas mensais. Propôs uma arquitetura frontend orientada a eventos adotada pelo time de engenharia, desenvolveu componentes reutilizáveis de design system e construiu módulos de integração com o backend usados em diferentes partes da plataforma.\n- Reconstruiu um Form Builder dinâmico da v1 para a v2, adicionando suporte a campos aninhados, tipos de input complexos e validação em tempo real, preservando a compatibilidade com os schemas de formulário em JSON existentes.\n- Desenvolveu formulários dinâmicos para o Fieldlink, uma plataforma orientada a workflows, usando React, Formik e JSON Schema para viabilizar processos de coleta de dados específicos por cliente, com formulários gerados e renderizados em tempo de execução.\n- Arquitetou e desenvolveu uma biblioteca reutilizável de integração em React para o framework de workflows Flow Build, abstraindo a comunicação MQTT, as interações com workflows e a integração frontend em um pacote compartilhado para aplicações de clientes.\n- Mentorou desenvolvedores juniores por meio de onboarding, orientação técnica e compartilhamento de conhecimento sobre arquitetura frontend, React e TypeScript.',
+        'Ingeniero de Software Frontend contribuyendo a plataformas corporativas de flujos de trabajo y soluciones de e-commerce a gran escala.\n\n- Contribuyó a la modernización de una plataforma de e-commerce que generaba millones de reales en ventas mensuales. Propuso una arquitectura frontend orientada a eventos adoptada por el equipo de ingeniería, desarrolló componentes reutilizables de design system y construyó módulos de integración con el backend usados en distintas partes de la plataforma.\n- Reconstruyó un Form Builder dinámico de v1 a v2, incorporando soporte para campos anidados, tipos de input complejos y validación en tiempo real, preservando la compatibilidad con los esquemas de formularios en JSON existentes.\n- Desarrolló formularios dinámicos para Fieldlink, una plataforma orientada a flujos de trabajo, usando React, Formik y JSON Schema para habilitar procesos de recolección de datos específicos por cliente, con formularios generados y renderizados en tiempo de ejecución.\n- Arquitectó y desarrolló una biblioteca reutilizable de integración en React para el framework de flujos de trabajo Flow Build, abstrayendo la comunicación MQTT, las interacciones con los flujos y la integración frontend en un paquete compartido para aplicaciones de clientes.\n- Mentorizó a desarrolladores junior mediante onboarding, orientación técnica e intercambio de conocimiento sobre arquitectura frontend, React y TypeScript.',
       ),
       logoUrl:
         'https://daxmkexweadrkobbnuxj.supabase.co/storage/v1/object/public/portfolio-images/site/experiences/fdte_logo.webp',
@@ -1812,14 +1994,12 @@ export async function seedExperiences(db: PrismaClient): Promise<void> {
       startAt: new Date('2020-03-01'),
       endAt: new Date('2023-05-31'),
       skillIds: [
-        ID.skills.typescript,
         ID.skills.react,
-        ID.skills.nodejs,
-        ID.skills.cicd,
+        ID.skills.redux,
+        ID.skills.typescript,
+        ID.skills.javascript,
+        ID.skills.formik,
         ID.skills.designSystems,
-        ID.skills.accessibility,
-        ID.skills.leadership,
-        ID.skills.communication,
       ],
     },
   ];
