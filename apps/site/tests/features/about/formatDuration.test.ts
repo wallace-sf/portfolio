@@ -13,7 +13,8 @@ describe('formatDuration', () => {
   });
 
   it('should return only years when months is zero', () => {
-    const result = formatDuration('2021-03-01', 'en-US', '2023-03-01');
+    // Mar 2021 through Feb 2023, both months counted: 24 months.
+    const result = formatDuration('2021-03-01', 'en-US', '2023-02-28');
     expect(result).toMatch(YEAR_PATTERN);
     expect(result).not.toMatch(MONTH_PATTERN);
   });
@@ -29,6 +30,27 @@ describe('formatDuration', () => {
     expect(result).toMatch(
       new RegExp(`${YEAR_PATTERN.source}|${MONTH_PATTERN.source}`),
     );
+  });
+
+  it('should count months as stored when the browser is behind UTC', () => {
+    const originalTz = process.env.TZ;
+    process.env.TZ = 'America/Sao_Paulo';
+    try {
+      // Locally the start is 30 Sep 2024, which would add a month.
+      const result = formatDuration(
+        '2024-10-01T00:00:00.000Z',
+        'en-US',
+        '2025-09-15T00:00:00.000Z',
+      );
+      expect(result).toBe('1 year');
+    } finally {
+      process.env.TZ = originalTz;
+    }
+  });
+
+  it('should count both the start and the end month, like LinkedIn', () => {
+    const result = formatDuration('2024-10-01', 'en-US', '2026-05-31');
+    expect(result).toBe('1 year 8 months');
   });
 
   it('should return minimum of 1 month when duration rounds to zero', () => {

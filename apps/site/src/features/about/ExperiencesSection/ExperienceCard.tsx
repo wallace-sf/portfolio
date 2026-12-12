@@ -39,10 +39,12 @@ export interface IExperienceCardProps {
   children?: ReactNode;
 }
 
+/** Pinned to UTC so a first-of-month date isn't shown as the previous month behind UTC. */
 function formatDate(dateStr: string, locale: string): string {
   return new Intl.DateTimeFormat(locale, {
     month: 'short',
     year: 'numeric',
+    timeZone: 'UTC',
   }).format(new Date(dateStr));
 }
 

@@ -5,9 +5,12 @@ export function formatDuration(
 ): string {
   const start = new Date(startAt);
   const end = endAt ? new Date(endAt) : new Date();
+  // UTC, like the stored dates, so the local timezone can't shift a month.
+  // Both the start and the end month count, as LinkedIn does (Oct–May = 8 months).
   const totalMonths =
-    (end.getFullYear() - start.getFullYear()) * 12 +
-    (end.getMonth() - start.getMonth());
+    (end.getUTCFullYear() - start.getUTCFullYear()) * 12 +
+    (end.getUTCMonth() - start.getUTCMonth()) +
+    1;
   const years = Math.floor(totalMonths / 12);
   const months = totalMonths % 12;
 
