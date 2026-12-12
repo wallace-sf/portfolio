@@ -10250,13 +10250,25 @@
         "priority": "medium",
         "subtasks": [],
         "updatedAt": "2026-12-10T23:17:03.526Z"
+      },
+      {
+        "id": "4",
+        "title": "Fix experience dates shifted a month early (#1329)",
+        "description": "Format experience dates and durations in UTC so first-of-month dates don't render as the previous month in negative-offset timezones.",
+        "details": "GitHub issue #1329. ExperienceCard formatDate gets timeZone 'UTC' (mirrors formatPublishedAt); formatDuration uses UTC getters. Tests pin TZ=America/Sao_Paulo.",
+        "testStrategy": "",
+        "status": "done",
+        "dependencies": [],
+        "priority": "medium",
+        "subtasks": [],
+        "updatedAt": "2026-12-12T20:29:08.727Z"
       }
     ],
     "metadata": {
       "version": "1.0.0",
       "lastModified": "2026-10-24T02:47:10.899Z",
-      "taskCount": 3,
-      "completedCount": 3,
+      "taskCount": 4,
+      "completedCount": 4,
       "tags": [
         "career-update"
       ]
